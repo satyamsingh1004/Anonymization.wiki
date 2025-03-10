@@ -1,3 +1,4 @@
+## Types of Anonymization
 ### Prospective anonymization
 * Prospective anonymization, also known as "anonymization at design time" or "proactive anonymization," refers to the process of anonymizing data before it's collected or stored.  It's a proactive approach to data privacy that aims to prevent sensitive information from ever being exposed.
 * Unlike retrospective anonymization (anonymizing data after it's been collected), prospective anonymization focuses on preventing the collection of identifiable data in the first place.
@@ -9,7 +10,7 @@
 * anonymizing data after it's been collected
 
 
-### Anonymization Techniques
+## Anonymization Techniques
 * Data Masking: Replacing sensitive data with fictitious but realistic values during data entry.
 * Data Generalization: Aggregating or generalizing data to reduce granularity and make it less identifiable
 * Data Suppression: Removing or omitting sensitive data fields
